@@ -1,4 +1,4 @@
-# Robocon Low Level Programming
+# Low Level Programming with Micro-ROS and ESP-IDF
 
 Develop ESP32 using ESPIDF framework and micro ros in c.
 
